@@ -1,333 +1,513 @@
-1<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Priyanka L Portfolio</title>
-    <meta name="description" content="Portfolio and résumé of Priyanka L, MCA graduate specialising in Machine Learning, Computer Vision and Flutter development.">
-<link rel="icon" href="resource/favicon.svg" type="image/svg+xml">    <link rel="stylesheet" href="style.css">
+    <title>Priyanka L — Software, AI &amp; Flutter Developer</title>
+    <meta name="description" content="Portfolio of Priyanka L — MCA graduate (9.7 CGPA), BCA Gold Medalist, Best Outgoing Student, Rotaract Director, and AI/Flutter Developer.">
+    <link rel="icon" href="resource/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav>
-    <a href="#" class="nav-link">Home</a>
-    <a href="#about" class="nav-link">About</a>
-    <a href="#skills" class="nav-link">Skills</a>
-    <a href="#education" class="nav-link">Education</a>
-    <a href="#projects" class="nav-link">Projects</a>
-    <a href="#certifications" class="nav-link">Certifications</a>
-    <a href="#contact" class="nav-link">Contact</a>
-</nav>
-
-<section id="about" class="about">
-
-    <div class="about-image">
-        <img src="resource/profile.jpg" alt="Priyanka L">
-    </div>
-
-    <div class="about-content">
-        <h2>About Me</h2>
-        <h3>Hello, I'm Priyanka 👋</h3>
-
-        <p>
-            I am an MCA graduate from the University of Mysore with a strong
-            passion for Machine Learning, Computer Vision, Flutter, and Python
-            development.
-        </p>
-
-        <p>
-            I enjoy building intelligent applications that solve real-world
-            problems and continuously learning modern technologies to improve
-            my skills as a software developer.
-        </p>
-
-        <div class="about-details">
-            <div><span class="tag-icon">🤖</span>Machine Learning</div>
-            <div><span class="tag-icon">📱</span>Flutter Development</div>
-            <div><span class="tag-icon">🐍</span>Python Programming</div>
-            <div><span class="tag-icon">👁️</span>Computer Vision</div>
-        </div>
-
-        <a href="resource/priya_Resume.pdf" class="resume-btn" download>
-            <span>Download Resume</span>
-        </a>
-    </div>
-
-</section>
-
-<section id="skills" class="skills">
-    <h2>Skills</h2>
-
-    <div class="skills-container">
-        <div class="skill-card">
-            <div class="icon">🐍</div>
-            <h3>Python &amp; C++</h3>
-            <p>Programming Languages</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="icon">📱</div>
-            <h3>Flutter</h3>
-            <p>Mobile Development</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="icon">🤖</div>
-            <h3>Machine Learning</h3>
-            <p>AI &amp; Deep Learning</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="icon">👁️</div>
-            <h3>Computer Vision</h3>
-            <p>OpenCV &amp; Image Processing</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="icon">🌐</div>
-            <h3>Web Development</h3>
-            <p>HTML &middot; CSS &middot; JavaScript</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="icon">🛠️</div>
-            <h3>Git &amp; GitHub</h3>
-            <p>Version Control</p>
-        </div>
-    </div>
-</section>
-
-<section id="education" class="education">
-    <h2>Education &amp; Achievements</h2>
-
-    <div class="education-container">
-
-        <div class="education-card">
-            <div class="edu-icon">🎓</div>
-            <h3>Bachelor of Computer Applications</h3>
-            <h4>SBRR Mahajana First Grade College</h4>
-            <p>2021 - 2024</p>
-            <span class="cgpa">CGPA : 9.5</span>
-        </div>
-        <div class="education-card">
-            <div class="edu-icon">🎓</div>
-            <h3>Master of Computer Applications</h3>
-            <h4>University of Mysore</h4>
-            <p>2024 - 2026</p>
-            <span class="cgpa">CGPA : 9.7</span>
-        </div>
-
-        <div class="education-card achievement">
-            <div class="edu-icon">🥇</div>
-            <h3>Gold Medalist</h3>
-            <p>Awarded Gold Medal in BCA for outstanding academic performance.</p>
-        </div>
-
-        <div class="education-card achievement">
-            <div class="edu-icon">🏆</div>
-            <h3>Best Outgoing Student From BCA 2024</h3>
-            <p>Recognized for academic excellence and overall performance.</p>
-        </div>
-        
-
-    </div>
-</section>
-
-<section id="projects" class="projects">
-    <h2>My Projects</h2>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <div class="project-img">
-                <img src="resource/pg4.png" alt="Neurodegenerative Disease Prediction">
-            </div>
-            <div class="project-content">
-                <h3>Neurodegenerative Disease Prediction</h3>
-                <p>
-                    Developed a Parkinson's disease prediction system using a
-                    Convolutional Neural Network (CNN), including image
-                    preprocessing, model training, and performance evaluation.
-                </p>
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>CNN</span>
-                    <span>Deep Learning</span>
-                </div>
-                <div class="project-buttons">
-                    <!-- <a href="#" target="_blank" rel="noopener">GitHub</a> -->
-                </div>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <div class="project-img">
-                <img src="resource/pg5.png" alt="Real-Time Traffic Sign Detection">
-            </div>
-            <div class="project-content">
-                <h3>Real-Time Traffic Sign Detection</h3>
-                <p>
-                    Built an offline Flutter Android application using an
-                    optimized YOLO model for real-time traffic sign detection.
-                    Reduced model size and improved speed using ONNX and
-                    TensorFlow Lite quantization.
-                </p>
-                <div class="tech-stack">
-                    <span>Flutter</span>
-                    <span>YOLO</span>
-                    <span>ONNX</span>
-                    <span>TensorFlow Lite</span>
-                </div>
-            <div class="project-buttons">
-    <a href="https://github.com/somumahadev/smaraksh"
-       target="_blank"
-       rel="noopener noreferrer">
-        GitHub
-    </a>
-</div>
-            </div>
-        </div>
-<div class="project-card">
-    <div class="project-img">
-        <img src="resource/soft-flower.png" alt="SOFT FLOWER AI Skincare Agent">
-    </div>
-
-    <div class="project-content">
-        <h3>SOFT FLOWER — AI Skincare Agent</h3>
-
-        <p>
-            Built a domain-specific AI agent for skincare product
-            guidance, including product recommendations, ingredients,
-            routines, pricing, shipping, and returns.
-        </p>
-
-        <div class="tech-stack">
-            <span>Qwen3-4B</span>
-            <span>QLoRA</span>
-            <span>Python</span>
-            <span>Node.js</span>
-            <span>Express</span>
-            <span>Render</span>
-        </div>
-
-        <div class="project-buttons">
-            <a href="https://priyalakshman0814-source.github.io/ai_agent_integration/"
-               target="_blank"
-               rel="noopener">
-                Live Demo
+    <!-- Minimal Top Navigation -->
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a href="#top" class="brand" aria-label="Priyanka L Home">
+                <span class="brand-mark">Priyanka</span><span class="brand-dot">L</span>
             </a>
 
-            <a href="https://github.com/priyalakshman0814-source/ai_agent_integration"
-               target="_blank"
-               rel="noopener">
-                GitHub
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#journey" class="nav-link">Achievements</a>
+                <a href="#experience" class="nav-link">Internships</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="nav-cta">Get In Touch</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#journey" class="mobile-link">Achievements</a>
+            <a href="#experience" class="mobile-link">Internships</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#contact" class="mobile-link mobile-cta">Get In Touch</a>
+        </div>
+    </header>
+
+    <!-- Editorial Reference Hero Section -->
+    <section class="hero" aria-label="Introduction">
+        <!-- Layer 1: Giant Studio Background Typography -->
+        <div class="hero-type" aria-hidden="true">
+            <div class="type-row type-row-primary">
+                <span class="type-outline">NKA</span>
+                <span class="type-solid-dark">PRIYANKA</span>
+                <span class="type-outline">PRIY</span>
+            </div>
+            <div class="type-row type-row-secondary">
+                <span class="type-outline">PER</span>
+                <span class="type-solid-white">DEVELOPER</span>
+                <span class="type-outline">DEV</span>
+            </div>
+            <div class="type-script">AI &amp; Software</div>
+        </div>
+
+        <!-- Layer 2: Background Milestone Collage Cards (exact user order) -->
+        <div class="hero-cards" aria-label="Featured Highlights">
+            <!-- 1. Gold Medal in BCA -->
+            <a href="#journey" class="bg-card card-gold" data-lightbox-src="resource/award-gold-medal.jpg" data-lightbox-title="Gold Medalist in BCA" data-lightbox-sub="Awarded Gold Medal at SBRR Mahajana First Grade College">
+                <img src="resource/award-gold-medal.jpg" alt="Priyanka L receiving Gold Medal in BCA">
+                <span class="bg-card-tag">
+                    <span class="tag-dot gold"></span>
+                    Gold Medal · BCA
+                </span>
+            </a>
+
+            <!-- 2. Best Outgoing Student -->
+            <a href="#journey" class="bg-card card-best" data-lightbox-src="resource/award-best-outgoing.jpg" data-lightbox-title="Best Outgoing Student" data-lightbox-sub="Recognized for academic excellence &amp; overall performance in BCA 2024">
+                <img src="resource/award-best-outgoing.jpg" alt="Priyanka L receiving Best Outgoing Student award">
+                <span class="bg-card-tag">
+                    <span class="tag-dot blue"></span>
+                    Best Outgoing Student
+                </span>
+            </a>
+
+            <!-- 3. Director in Rotaract Club -->
+            <a href="#rotaract" class="bg-card card-rotaract-dir" data-lightbox-src="resource/rotaract-director.jpg" data-lightbox-title="Director · Rotaract Club" data-lightbox-sub="Rotaract Club of Mysore Midtown — Leadership &amp; Community Service">
+                <img src="resource/rotaract-director.jpg" alt="Priyanka L speaking as Director at Rotaract Club of Mysore Midtown">
+                <span class="bg-card-tag">
+                    <span class="tag-dot navy"></span>
+                    Rotaract Director
+                </span>
+            </a>
+
+            <!-- 4. Rotaractor of the Year -->
+            <a href="#rotaract" class="bg-card card-rotaract-award" data-lightbox-src="resource/rotaract-award.jpg" data-lightbox-title="Rotaractor of the Year Award" data-lightbox-sub="Honored by Rotaract Club of Mysore Midtown for commitment and leadership">
+                <img src="resource/rotaract-award.jpg" alt="Priyanka L holding Rotaractor of the Year Award">
+                <span class="bg-card-tag">
+                    <span class="tag-dot gold"></span>
+                    Rotaractor of the Year
+                </span>
+            </a>
+
+            <!-- 5. Internship at Win Centre -->
+            <a href="#experience" class="bg-card card-win" data-lightbox-src="resource/intern-win-centre.jpg" data-lightbox-title="Win Research Centre Internship" data-lightbox-sub="Business Development Intern — Jan 2024 to Feb 2024">
+                <img src="resource/intern-win-centre.jpg" alt="Priyanka L during internship at Win Research Centre">
+                <span class="bg-card-tag">
+                    <span class="tag-dot blue"></span>
+                    Win Centre Intern
+                </span>
+            </a>
+
+            <!-- 6. Internship at Ignite Labs -->
+            <a href="#experience" class="bg-card card-ignite" data-lightbox-src="resource/intern-ignite-labs.jpg" data-lightbox-title="Ignite Labs Internship" data-lightbox-sub="Industry engagement and collaborative communication at Ignite Labs">
+                <img src="resource/intern-ignite-labs-clean.jpg" alt="Priyanka L during internship at Ignite Labs">
+                <span class="bg-card-tag">
+                    <span class="tag-dot navy"></span>
+                    Ignite Labs Intern
+                </span>
             </a>
         </div>
-    </div>
-</div>
-    </div>
-</section>
-    <section id="experience">
 
-    <h2>Experience</h2>
-
-    <div class="experience-card">
-
-        <h3>Business Development Intern</h3>
-
-        <h4>Win Research Centre (WRC)</h4>
-
-        <p>Feb 2024 – Mar 2024 · 2 months</p>
-
-        <p>Mysore, Karnataka, India · On-site</p>
-
-        <p>
-            Video creator, editor and marketing.
-        </p>
-
-    </div>
-
-</section>
-<section id="certifications">
-
-    <h2>Certifications</h2>
-
-    <div class="certificate-card">
-
-        <h3>Internship Certificate</h3>
-
-        <p class="certificate-organization">
-            Ignite AI Labs (India)
-        </p>
-
-        <p>
-            Internship focused on supporting a production fitness
-            and health coaching application, including issue
-            resolution, reliability improvements.
-        </p>
-
-        <p class="certificate-date">
-            <strong>Date:</strong> 21 August 2026
-        </p>
-
-        <a 
-            href="https://lnkd.in/p/dGEVmBhh"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="certificate-btn">
-            View Certificate
-        </a>
-
-    </div>
-
-</section>
-<section id="contact" class="contact">
-    <h2>Let's Connect</h2>
-
-    <p class="contact-text">
-        I'm always open to discussing new opportunities, projects,
-        and collaborations. Feel free to reach out!
-    </p>
-
-    <div class="contact-container">
-
-        <div class="contact-card">
-            <div class="icon">📧</div>
-            <h3>Email</h3>
-            <a href="mailto:priyalakshman0814@gmail.com">priyalakshman0814@gmail.com</a>
+        <!-- Layer 3: Signature Glowing Blue Pill CTA -->
+        <div class="hero-cta-wrap">
+            <a href="#journey" class="hero-pill-btn">
+                <span>MY JOURNEY</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 3l14 9-6 1.5-2.5 6L5 3z"></path>
+                </svg>
+            </a>
+            <div class="hero-meta-strip">
+                <span>MCA · 9.7 CGPA</span>
+                <span class="sep">•</span>
+                <span>BCA Gold Medalist</span>
+                <span class="sep">•</span>
+                <span>ML &amp; Flutter</span>
+            </div>
         </div>
 
-        <div class="contact-card">
-            <div class="icon">📞</div>
-            <h3>Phone</h3>
-            <a href="tel:+916364254886">+91 6364254886</a>
+        <!-- Layer 4: Cutout Foreground Portrait -->
+        <div class="hero-portrait">
+            <img src="resource/hero-portrait.png" alt="Priyanka L — Software and AI Developer">
         </div>
+    </section>
 
-        <div class="contact-card">
-    <div class="icon">💼</div>
-    <h3>LinkedIn</h3>
-    <a href="https://www.linkedin.com/in/priyanka-l-610176292/" target="_blank" rel="noopener">
-        View Profile
-    </a>
-</div>
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-summary reveal">
+                    <span class="eyebrow">About Me</span>
+                    <h2>Bridging intelligent AI models with real-world software.</h2>
+                    <p class="lead">
+                        I'm <strong>Priyanka L</strong>, an MCA graduate from the <strong>University of Mysore</strong> (9.7 CGPA) with a strong foundation in Python, Machine Learning, Computer Vision, and Flutter mobile development.
+                    </p>
+                    <p>
+                        From earning the Gold Medal and Best Outgoing Student honor in BCA to serving as a Director in the Rotaract Club of Mysore Midtown and completing industry internships at Win Research Centre and Ignite Labs, I thrive where technology, leadership, and impact meet.
+                    </p>
+                    <div class="about-actions">
+                        <a href="resource/Resume.pdf" class="btn-primary" download>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download Resume
+                        </a>
+                        <a href="#contact" class="btn-outline">Let's Talk</a>
+                    </div>
+                </div>
 
-        <div class="contact-card">
-            <div class="icon">💻</div>
-            <h3>GitHub</h3>
-            <a href="https://github.com/priyalakshman0814-source" target="_blank" rel="noopener">GitHub</a>
+                <div class="about-stats reveal">
+                    <div class="stat-card">
+                        <span class="stat-value">9.7</span>
+                        <span class="stat-label">MCA CGPA</span>
+                        <span class="stat-sub">University of Mysore · 2024–2026</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-value">9.5</span>
+                        <span class="stat-label">BCA CGPA</span>
+                        <span class="stat-sub">SBRR Mahajana FGC · 2021–2024</span>
+                    </div>
+                    <div class="stat-card accent-gold">
+                        <span class="stat-value">Gold</span>
+                        <span class="stat-label">Medalist &amp; Best Outgoing</span>
+                        <span class="stat-sub">Academic Topper · BCA</span>
+                    </div>
+                    <div class="stat-card accent-blue">
+                        <span class="stat-value">2+</span>
+                        <span class="stat-label">Internships &amp; Leadership</span>
+                        <span class="stat-sub">Win Centre · Ignite Labs · Rotaract</span>
+                    </div>
+                </div>
+            </div>
         </div>
+    </section>
 
+    <!-- Academics & Honors (Photo Order 1 & 2) -->
+    <section id="journey" class="section journey-section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Academic Milestones</span>
+                <h2>Honors &amp; Education</h2>
+                <p>Recognized for consistent academic excellence across Computer Applications.</p>
+            </div>
+
+            <div class="milestone-grid two-col">
+                <!-- Photo 1: Gold Medal in BCA -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame" data-lightbox-src="resource/award-gold-medal.jpg" data-lightbox-title="Gold Medalist in BCA" data-lightbox-sub="Awarded Gold Medal at SBRR Mahajana First Grade College (01/04/2025)">
+                        <img src="resource/award-gold-medal.jpg" alt="Priyanka L receiving Gold Medal in BCA">
+                        <span class="photo-badge gold">01 · Gold Medalist</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">SBRR Mahajana First Grade College · BCA</div>
+                        <h3>Gold Medalist in BCA</h3>
+                        <p>Awarded the prestigious Gold Medal for achieving top academic distinction and maintaining a 9.5 CGPA across the Bachelor of Computer Applications program.</p>
+                    </div>
+                </article>
+
+                <!-- Photo 2: Best Outgoing Student -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame" data-lightbox-src="resource/award-best-outgoing.jpg" data-lightbox-title="Best Outgoing Student from BCA 2024" data-lightbox-sub="Recognized for academic excellence and overall performance at SBRR MFGC">
+                        <img src="resource/award-best-outgoing.jpg" alt="Priyanka L receiving Best Outgoing Student award">
+                        <span class="photo-badge blue">02 · Best Outgoing Student</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">SBRR Mahajana First Grade College · 2024</div>
+                        <h3>Best Outgoing Student</h3>
+                        <p>Honored as the Best Outgoing Student from BCA 2024 for all-round academic excellence, leadership, and active campus contributions.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Degree Cards -->
+            <div class="edu-strip">
+                <div class="edu-pill reveal">
+                    <div class="edu-pill-top">
+                        <span class="edu-degree">Master of Computer Applications (MCA)</span>
+                        <span class="edu-score">9.7 CGPA</span>
+                    </div>
+                    <div class="edu-pill-sub">University of Mysore · 2024 – 2026</div>
+                    <p>Focused on Python, C++, Digital Image Processing, Network Security, Convolutional Neural Networks (CNN), and AI learning models.</p>
+                </div>
+
+                <div class="edu-pill reveal">
+                    <div class="edu-pill-top">
+                        <span class="edu-degree">Bachelor of Computer Applications (BCA)</span>
+                        <span class="edu-score">9.5 CGPA</span>
+                    </div>
+                    <div class="edu-pill-sub">SBRR Mahajana First Grade College · 2021 – 2024</div>
+                    <p>Graduated as Gold Medalist and Best Outgoing Student while building deep learning systems and full-stack software fundamentals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership: Rotaract Club (Photo Order 3 & 4) -->
+    <section id="rotaract" class="section rotaract-section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Leadership &amp; Community</span>
+                <h2>Rotaract Club of Mysore Midtown</h2>
+                <p>Serving as Director and recognized for impactful club leadership and community service.</p>
+            </div>
+
+            <div class="milestone-grid two-col">
+                <!-- Photo 3: Director in Rotaract Club -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame portrait-crop" data-lightbox-src="resource/rotaract-director.jpg" data-lightbox-title="Director — Rotaract Club of Mysore Midtown" data-lightbox-sub="Addressing members and leading club initiatives at Rotary Mysore Midtown">
+                        <img src="resource/rotaract-director.jpg" alt="Priyanka L speaking at podium for Rotaract Club of Mysore Midtown">
+                        <span class="photo-badge navy">03 · Leadership</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">Rotaract Club of Mysore Midtown</div>
+                        <h3>Director in the Rotaract Club</h3>
+                        <p>Led service projects, stage presentations, and team coordination as Director, fostering collaboration and lasting community impact.</p>
+                    </div>
+                </article>
+
+                <!-- Photo 4: Rotaractor of the Year -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame portrait-crop-upper" data-lightbox-src="resource/rotaract-award.jpg" data-lightbox-title="Rotaractor of the Year Award" data-lightbox-sub="Presented to Rtr. Priyanka L by Rotaract Club of Mysore Midtown">
+                        <img src="resource/rotaract-award.jpg" alt="Priyanka L with Rotaractor of the Year Award certificate">
+                        <span class="photo-badge gold">04 · Club Honor</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">Rtr. Priyanka L · Mysore Midtown</div>
+                        <h3>Rotaractor of the Year Award</h3>
+                        <p>Awarded Rotaractor of the Year in appreciation of outstanding commitment, leadership, and impactful service throughout the year.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships & Experience (Photo Order 5 & 6) -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Industry Exposure</span>
+                <h2>Internships</h2>
+                <p>Hands-on professional experience in software pitching, brand communication, and collaborative tech environments.</p>
+            </div>
+
+            <div class="milestone-grid two-col">
+                <!-- Photo 5: Win Centre Internship -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame" data-lightbox-src="resource/intern-win-centre.jpg" data-lightbox-title="Win Research Centre — Business Development Intern" data-lightbox-sub="01/2024 – 02/2024 · Delivered software pitches and brand content">
+                        <img src="resource/intern-win-centre.jpg" alt="Priyanka L receiving internship document at Win Research Centre">
+                        <span class="photo-badge blue">05 · Jan – Feb 2024</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">Win Research Centre</div>
+                        <h3>Business Development Intern</h3>
+                        <p>Delivered effective software pitches and contributed to social media content creation for brand promotion while collaborating closely with the team.</p>
+                    </div>
+                </article>
+
+                <!-- Photo 6: Ignite Labs Internship -->
+                <article class="photo-card reveal">
+                    <div class="photo-frame" data-lightbox-src="resource/intern-ignite-labs.jpg" data-lightbox-title="Ignite Labs — Internship" data-lightbox-sub="Interactive communication, mentoring discussions, and team engagement at Ignite Labs">
+                        <img src="resource/intern-ignite-labs-clean.jpg" alt="Priyanka L interviewing mentor during Ignite Labs internship">
+                        <span class="photo-badge navy">06 · Ignite Labs</span>
+                        <span class="zoom-hint" aria-hidden="true">View</span>
+                    </div>
+                    <div class="photo-body">
+                        <div class="meta-line">Ignite Labs</div>
+                        <h3>Intern — Ignite Labs</h3>
+                        <p>Participated in interactive sessions, mentor conversations, and collaborative workshops, sharpening technical communication and real-world problem solving.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Selected Work</span>
+                <h2>Featured Projects</h2>
+                <p>AI, Deep Learning, and Mobile Computer Vision applications built from research to deployment.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-visual">
+                        <img src="resource/pg5.png" alt="Smaraksh Real-Time Traffic Sign Detection">
+                        <span class="project-tag">MCA · July 2026</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Real-Time Traffic Sign Detection</h3>
+                        <p>
+                            Built an offline Flutter Android application using an optimized YOLO model for real-time traffic sign detection. Reduced model size and inference latency using ONNX and TensorFlow Lite quantization.
+                        </p>
+                        <div class="tech-pills">
+                            <span>Flutter</span>
+                            <span>YOLO</span>
+                            <span>ONNX</span>
+                            <span>TensorFlow Lite</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-visual">
+                        <img src="resource/pg4.png" alt="Neurodegenerative Disease Prediction Model">
+                        <span class="project-tag">BCA · Feb – Jun 2024</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Neurodegenerative Disease Prediction</h3>
+                        <p>
+                            Developed a Parkinson's disease prediction system powered by a Convolutional Neural Network (CNN), covering medical image preprocessing, model training, and performance evaluation.
+                        </p>
+                        <div class="tech-pills">
+                            <span>Python</span>
+                            <span>CNN</span>
+                            <span>Deep Learning</span>
+                            <span>Image Processing</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Capabilities</span>
+                <h2>Technical Expertise</h2>
+                <p>Tools, languages, and core AI concepts I work with to build reliable software.</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Python &amp; C++</h3>
+                    <p>Core programming, algorithmic problem solving, and automated data workflows.</p>
+                </div>
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">📱</div>
+                    <h3>Flutter &amp; Mobile AI</h3>
+                    <p>Cross-platform Android apps integrating quantized TFLite and ONNX models offline.</p>
+                </div>
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">🤖</div>
+                    <h3>Machine Learning &amp; CNN</h3>
+                    <p>Deep learning architectures, model training, evaluation, and predictive modeling.</p>
+                </div>
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">👁️</div>
+                    <h3>Computer Vision</h3>
+                    <p>OpenCV, YOLO object detection, digital image processing, and data annotation.</p>
+                </div>
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>Clean responsive interfaces using HTML5, CSS3, and modern JavaScript.</p>
+                </div>
+                <div class="skill-tile reveal">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Docker, Git &amp; GitHub</h3>
+                    <p>Version control, reproducible workflows, and industry-standard collaboration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-shell reveal">
+                <div class="contact-intro">
+                    <span class="eyebrow">Contact</span>
+                    <h2>Let's build something meaningful together.</h2>
+                    <p>
+                        Open to entry-level Software Developer, Data Engineer, Machine Learning, and Flutter opportunities. Based in <strong>Mysore, India</strong> · Fluent in <strong>English &amp; Kannada</strong>.
+                    </p>
+                </div>
+
+                <div class="contact-cards">
+                    <a href="mailto:priyalakshman0814@gmail.com" class="contact-item">
+                        <span class="contact-badge">📧</span>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-val">priyalakshman0814@gmail.com</span>
+                        </div>
+                    </a>
+
+                    <a href="tel:+916364254886" class="contact-item">
+                        <span class="contact-badge">📞</span>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-val">+91 6364254886</span>
+                        </div>
+                    </a>
+
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-item">
+                        <span class="contact-badge">💼</span>
+                        <div>
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-val">Connect on LinkedIn</span>
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/priyalakshman0814-source" target="_blank" rel="noopener" class="contact-item">
+                        <span class="contact-badge">💻</span>
+                        <div>
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-val">priyalakshman0814-source</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">Priyanka<span>L</span></div>
+            <p class="footer-copy">© <span id="year"></span> Priyanka L. Crafted with care in Mysore.</p>
+            <a href="#top" class="back-top" aria-label="Back to top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- Photo Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-dialog">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button>
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxSub"></p>
+            </div>
+        </div>
     </div>
-</section>
 
-<footer>
-    <p>Designed &amp; Developed by <strong>Priyanka L</strong></p>
-    <p>© <span id="year"></span> All Rights Reserved.</p>
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
